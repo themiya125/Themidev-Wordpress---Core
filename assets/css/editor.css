@@ -1,0 +1,30 @@
+/* Block editor styles — keeps the editor close to the front end. */
+body {
+	font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	font-size: 18px;
+	line-height: 1.8;
+	color: #2a2f45;
+}
+h1, h2, h3, h4, h5, h6 { color: #0d1024; line-height: 1.25; letter-spacing: -.02em; }
+a { color: #5b5bf6; }
+blockquote {
+	padding: 18px 26px;
+	border-left: 4px solid #5b5bf6;
+	background: #eeeefe;
+}
+pre,
+.wp-block-code {
+	padding: 22px 24px;
+	border-radius: 14px;
+	background: #0f1226;
+	color: #d6dcff;
+	font-family: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+	font-size: 14px;
+}
+:not(pre) > code {
+	padding: 2px 7px;
+	border-radius: 6px;
+	background: #f6f7fb;
+	color: #c0335b;
+	font-size: .86em;
+}

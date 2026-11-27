@@ -1,0 +1,17 @@
+/*
+Theme Name:        ThemiDev
+Theme URI:         https://themidev.com
+Author:            ThemiDev
+Author URI:        https://themidev.com
+Description:       Custom theme for ThemiDev — web development services, portfolio, tutorial blog and code library. Content types (snippets, projects) are provided by the companion plugin "ThemiDev Core"; the theme degrades gracefully without it.
+Version:           1.0.0
+Requires at least: 6.3
+Tested up to:      6.7
+Requires PHP:      8.0
+License:           GNU General Public License v2 or later
+License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:       themidev
+Tags:              blog, portfolio, custom-menu, featured-images, threaded-comments, translation-ready
+*/
+
+/* Styles live in assets/css/main.css (enqueued in inc/enqueue.php). */
